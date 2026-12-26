@@ -1,6 +1,6 @@
 # Bonjour, je suis Adam Raffin
 
-Étudiant en première année du cycle ingénieur à l'Efrei Paris. Je conçois des sites web et des bases de données, du premier schéma jusqu'au code.
+Étudiant en première année du cycle ingénieur à l'Efrei Paris. Je réalise des sites web, des bases de données et des programmes d'optimisation en Python.
 
 ## Projets
 
@@ -14,7 +14,15 @@ Site web de voyage avec une carte du monde interactive et 19 destinations. J'ai 
 Base de données d'un hôtel-casino, de l'analyse des besoins aux requêtes : méthode MERISE, 19 tables, 20 requêtes SQL.
 `MySQL` `SQL` `Looping`
 
-Ces deux projets ont été réalisés en binôme avec Lilou Tissier.
+*Blue Horizons et Le Grand Lotus ont été réalisés en binôme avec Lilou Tissier.*
+
+### [Optimisation des coûts de transport](https://github.com/Adam972-mada/optimisation-transport)
+Programme qui répartit les livraisons au coût le plus bas et compare deux méthodes de calcul sur 24 problèmes. Projet en équipe de six.
+`Python` `NumPy` `Matplotlib`
+
+### [Ordonnancement de projets](https://github.com/Adam972-mada/ordonnancement-projets)
+Outil de planification qui calcule les dates, les marges et les chemins critiques d'un projet. Projet en équipe.
+`Python` `Théorie des graphes`
 
 ## Compétences
 
