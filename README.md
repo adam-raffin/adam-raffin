@@ -19,7 +19,3 @@ Ces deux projets ont été réalisés en binôme avec Lilou Tissier.
 - **Web** : HTML, CSS, JavaScript, D3.js
 - **Bases de données** : SQL, MySQL, modélisation MERISE
 - **Outils** : Git, GitHub, Looping
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/adam-raffin-92a7a3451/)
