@@ -4,11 +4,11 @@
 
 ## Projets
 
-### [Blue Horizons](https://github.com/Adam972-mada/Projet_de_programmation_WEB-RAFFIN-TISSIER)
+### [Blue Horizons](https://github.com/adam-raffin/Projet_de_programmation_WEB-RAFFIN-TISSIER)
 Site web de voyage avec une carte du monde interactive et 19 destinations. J'ai réalisé la page d'accueil, la carte et la page « À propos ».
 `HTML` `CSS` `JavaScript` `D3.js`
 
-[![Carte du monde interactive de Blue Horizons](https://raw.githubusercontent.com/Adam972-mada/Projet_de_programmation_WEB-RAFFIN-TISSIER/main/docs/accueil.png)](https://github.com/Adam972-mada/Projet_de_programmation_WEB-RAFFIN-TISSIER)
+[![Carte du monde interactive de Blue Horizons](https://raw.githubusercontent.com/adam-raffin/Projet_de_programmation_WEB-RAFFIN-TISSIER/main/docs/accueil.png)](https://github.com/adam-raffin/Projet_de_programmation_WEB-RAFFIN-TISSIER)
 
 ### [Le Grand Lotus](https://github.com/kyashiw2/ProjetDB_RAFFIN_TISSIER)
 Base de données d'un hôtel-casino, de l'analyse des besoins aux requêtes : méthode MERISE, 19 tables, 20 requêtes SQL.
@@ -16,11 +16,11 @@ Base de données d'un hôtel-casino, de l'analyse des besoins aux requêtes : m�
 
 *Blue Horizons et Le Grand Lotus ont été réalisés en binôme avec Lilou Tissier.*
 
-### [Optimisation des coûts de transport](https://github.com/Adam972-mada/optimisation-transport)
+### [Optimisation des coûts de transport](https://github.com/adam-raffin/optimisation-transport)
 Programme qui répartit les livraisons au coût le plus bas et compare deux méthodes de calcul sur 24 problèmes. Projet en équipe de six.
 `Python` `NumPy` `Matplotlib`
 
-### [Ordonnancement de projets](https://github.com/Adam972-mada/ordonnancement-projets)
+### [Ordonnancement de projets](https://github.com/adam-raffin/ordonnancement-projets)
 Outil de planification qui calcule les dates, les marges et les chemins critiques d'un projet. Projet en équipe.
 `Python` `Théorie des graphes`
 
