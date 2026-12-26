@@ -1,6 +1,6 @@
 # Bonjour, je suis Adam Raffin
 
-Étudiant ingénieur à l'Efrei Paris. Je conçois des sites web et des bases de données, du premier schéma jusqu'au code.
+Étudiant en première année du cycle ingénieur à l'Efrei Paris. Je conçois des sites web et des bases de données, du premier schéma jusqu'au code.
 
 ## Projets
 
@@ -18,6 +18,8 @@ Ces deux projets ont été réalisés en binôme avec Lilou Tissier.
 
 ## Compétences
 
-- **Web** : HTML, CSS, JavaScript, D3.js
+- **Programmation** : Python, C, Java, JavaScript
+- **Web** : HTML, CSS, D3.js
 - **Bases de données** : SQL, MySQL, modélisation MERISE
-- **Outils** : Git, GitHub, Looping
+- **Électronique et signal** : VHDL, MATLAB, Simulink
+- **Outils** : Git, GitHub, Linux
