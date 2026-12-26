@@ -1,12 +1,14 @@
 # Bonjour, je suis Adam Raffin
 
-Étudiant ingénieur à l'Efrei Paris. Je présente ici mes projets de développement web et de bases de données.
+Étudiant ingénieur à l'Efrei Paris. Je conçois des sites web et des bases de données, du premier schéma jusqu'au code.
 
 ## Projets
 
 ### [Blue Horizons](https://github.com/Adam972-mada/Projet_de_programmation_WEB-RAFFIN-TISSIER)
 Site web de voyage avec une carte du monde interactive et 19 destinations. J'ai réalisé la page d'accueil, la carte et la page « À propos ».
 `HTML` `CSS` `JavaScript` `D3.js`
+
+[![Carte du monde interactive de Blue Horizons](https://raw.githubusercontent.com/Adam972-mada/Projet_de_programmation_WEB-RAFFIN-TISSIER/main/docs/accueil.png)](https://github.com/Adam972-mada/Projet_de_programmation_WEB-RAFFIN-TISSIER)
 
 ### [Le Grand Lotus](https://github.com/kyashiw2/ProjetDB_RAFFIN_TISSIER)
 Base de données d'un hôtel-casino, de l'analyse des besoins aux requêtes : méthode MERISE, 19 tables, 20 requêtes SQL.
