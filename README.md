@@ -1,16 +1,25 @@
-## Hi there 👋
+# Bonjour, je suis Adam Raffin
 
-<!--
-**Adam972-mada/Adam972-mada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant ingénieur à l'Efrei Paris. Je présente ici mes projets de développement web et de bases de données.
 
-Here are some ideas to get you started:
+## Projets
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Blue Horizons](https://github.com/Adam972-mada/Projet_de_programmation_WEB-RAFFIN-TISSIER)
+Site web de voyage avec une carte du monde interactive et 19 destinations. J'ai réalisé la page d'accueil, la carte et la page « À propos ».
+`HTML` `CSS` `JavaScript` `D3.js`
+
+### [Le Grand Lotus](https://github.com/kyashiw2/ProjetDB_RAFFIN_TISSIER)
+Base de données d'un hôtel-casino, de l'analyse des besoins aux requêtes : méthode MERISE, 19 tables, 20 requêtes SQL.
+`MySQL` `SQL` `Looping`
+
+Ces deux projets ont été réalisés en binôme avec Lilou Tissier.
+
+## Compétences
+
+- **Web** : HTML, CSS, JavaScript, D3.js
+- **Bases de données** : SQL, MySQL, modélisation MERISE
+- **Outils** : Git, GitHub, Looping
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/adam-raffin-92a7a3451/)
