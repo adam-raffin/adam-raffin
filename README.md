@@ -34,4 +34,4 @@ Outil de planification qui calcule les dates, les marges et les chemins critique
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/adam-raffin-a04226438)
+[LinkedIn](https://www.linkedin.com/in/adam-raffin)
