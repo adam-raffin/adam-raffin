@@ -2,13 +2,7 @@
 
 Étudiant en première année du cycle ingénieur à l'Efrei Paris. Je réalise des sites web, des bases de données et des programmes d'optimisation en Python.
 
-## Projets
-
-### [Azel](https://github.com/adam-raffin/azel)
-Série d'aventure en 3D : personnages, décors et animation sont écrits en Python et calculés par Blender. Premier film de 7 minutes en cours de finition. Réalisée avec l'aide d'outils d'IA.
-`Python` `Blender` `FFmpeg`
-
-[![Azel : La nuit des disparus](https://raw.githubusercontent.com/adam-raffin/azel/main/images/banniere.jpg)](https://github.com/adam-raffin/azel)
+## Projets scolaires
 
 ### [Blue Horizons](https://github.com/adam-raffin/Projet_de_programmation_WEB-RAFFIN-TISSIER)
 Site web de voyage avec une carte du monde interactive et 19 destinations. J'ai réalisé la page d'accueil, la carte et la page « À propos ».
@@ -29,6 +23,14 @@ Programme qui répartit les livraisons au coût le plus bas et compare deux mét
 ### [Ordonnancement de projets](https://github.com/adam-raffin/ordonnancement-projets)
 Outil de planification qui calcule les dates, les marges et les chemins critiques d'un projet. Projet en équipe.
 `Python` `Théorie des graphes`
+
+## Projet personnel
+
+### [Azel](https://github.com/adam-raffin/azel)
+Série d'aventure en 3D : personnages, décors et animation sont écrits en Python et calculés par Blender. Premier film de 7 minutes en cours de finition. Réalisée avec l'aide d'outils d'IA.
+`Python` `Blender` `FFmpeg`
+
+[![Azel : La nuit des disparus](https://raw.githubusercontent.com/adam-raffin/azel/main/images/banniere.jpg)](https://github.com/adam-raffin/azel)
 
 ## Compétences
 
