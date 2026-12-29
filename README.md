@@ -4,6 +4,12 @@
 
 ## Projets
 
+### [Azel](https://github.com/adam-raffin/azel)
+Série d'aventure en 3D : personnages, décors et animation sont écrits en Python et calculés par Blender. Premier film de 7 minutes en cours de finition. Réalisée avec l'aide d'outils d'IA.
+`Python` `Blender` `FFmpeg`
+
+[![Azel : La nuit des disparus](https://raw.githubusercontent.com/adam-raffin/azel/main/images/banniere.jpg)](https://github.com/adam-raffin/azel)
+
 ### [Blue Horizons](https://github.com/adam-raffin/Projet_de_programmation_WEB-RAFFIN-TISSIER)
 Site web de voyage avec une carte du monde interactive et 19 destinations. J'ai réalisé la page d'accueil, la carte et la page « À propos ».
 `HTML` `CSS` `JavaScript` `D3.js`
